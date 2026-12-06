@@ -1,0 +1,193 @@
+{
+  "category": "Break-v1",
+  "track": "Track 2 \u2014 Python 8-Worker Routing Failure Cluster",
+  "pinned_commit": "65054c562d7d4fbce8c1328828d566e6ffb8e77a",
+  "codec_id": "platos-key/smollm2-qwen2.5-kv64-v1",
+  "translator_sha256": "5270542705d3df210c04505b238b727c47f0b0b5ea0081785bbd7dc039dd4b70",
+  "hardware": "cuda (NVIDIA GeForce RTX 4060)",
+  "dtype": "torch.bfloat16",
+  "n_functions": 12,
+  "n_workers": 8,
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "max_code_tokens": 113,
+  "max_code_tokens_limit": 192,
+  "max_pairwise_minhash_jaccard": 0.3438,
+  "max_archive_minhash_jaccard": 0.0312,
+  "cluster_sha256": "0bee6d98691fd22ca3bab6082df92b5e83a84ff7f853aaddb3161ca48f89b439",
+  "aggregate": {
+    "native_raw_intact": {
+      "hits": 120,
+      "total": 120,
+      "acc": 1.0,
+      "ci95": [
+        0.969,
+        1.0
+      ],
+      "mcnemar_p_vs_native_raw": 1.0
+    },
+    "english_64tok_intact": {
+      "hits": 120,
+      "total": 120,
+      "acc": 1.0,
+      "ci95": [
+        0.969,
+        1.0
+      ],
+      "mcnemar_p_vs_native_raw": 1.0
+    },
+    "neuralese_smol_intact": {
+      "hits": 36,
+      "total": 120,
+      "acc": 0.3,
+      "ci95": [
+        0.2253,
+        0.3872
+      ],
+      "mcnemar_p_vs_native_raw": 0.0
+    },
+    "neuralese_smol_stripped": {
+      "hits": 22,
+      "total": 120,
+      "acc": 0.1833,
+      "ci95": [
+        0.1243,
+        0.262
+      ],
+      "mcnemar_p_vs_native_raw": 0.0
+    },
+    "null_kv_shuffle": {
+      "hits": 11,
+      "total": 120,
+      "acc": 0.0917,
+      "ci95": [
+        0.052,
+        0.1567
+      ],
+      "mcnemar_p_vs_native_raw": 0.0
+    },
+    "neuralese_qwen_procrustes_intact": {
+      "hits": 46,
+      "total": 120,
+      "acc": 0.3833,
+      "ci95": [
+        0.3012,
+        0.4727
+      ],
+      "mcnemar_p_vs_native_raw": 0.0
+    },
+    "neuralese_qwen_procrustes_stripped": {
+      "hits": 11,
+      "total": 120,
+      "acc": 0.0917,
+      "ci95": [
+        0.052,
+        0.1567
+      ],
+      "mcnemar_p_vs_native_raw": 0.0
+    }
+  },
+  "per_seed": {
+    "2026": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.4167,
+      "neuralese_smol_stripped": 0.25,
+      "null_kv_shuffle": 0.0833,
+      "neuralese_qwen_procrustes_intact": 0.4167,
+      "neuralese_qwen_procrustes_stripped": 0.1667
+    },
+    "2027": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.3333,
+      "neuralese_smol_stripped": 0.1667,
+      "null_kv_shuffle": 0.0,
+      "neuralese_qwen_procrustes_intact": 0.3333,
+      "neuralese_qwen_procrustes_stripped": 0.0833
+    },
+    "2028": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.1667,
+      "neuralese_smol_stripped": 0.0833,
+      "null_kv_shuffle": 0.0,
+      "neuralese_qwen_procrustes_intact": 0.4167,
+      "neuralese_qwen_procrustes_stripped": 0.0
+    },
+    "2029": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.25,
+      "neuralese_smol_stripped": 0.1667,
+      "null_kv_shuffle": 0.0833,
+      "neuralese_qwen_procrustes_intact": 0.4167,
+      "neuralese_qwen_procrustes_stripped": 0.1667
+    },
+    "2030": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.4167,
+      "neuralese_smol_stripped": 0.1667,
+      "null_kv_shuffle": 0.1667,
+      "neuralese_qwen_procrustes_intact": 0.4167,
+      "neuralese_qwen_procrustes_stripped": 0.0
+    },
+    "2031": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.3333,
+      "neuralese_smol_stripped": 0.3333,
+      "null_kv_shuffle": 0.0,
+      "neuralese_qwen_procrustes_intact": 0.3333,
+      "neuralese_qwen_procrustes_stripped": 0.25
+    },
+    "2032": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.25,
+      "neuralese_smol_stripped": 0.1667,
+      "null_kv_shuffle": 0.0833,
+      "neuralese_qwen_procrustes_intact": 0.3333,
+      "neuralese_qwen_procrustes_stripped": 0.0833
+    },
+    "2033": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.3333,
+      "neuralese_smol_stripped": 0.25,
+      "null_kv_shuffle": 0.0,
+      "neuralese_qwen_procrustes_intact": 0.4167,
+      "neuralese_qwen_procrustes_stripped": 0.1667
+    },
+    "2034": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.3333,
+      "neuralese_smol_stripped": 0.0833,
+      "null_kv_shuffle": 0.3333,
+      "neuralese_qwen_procrustes_intact": 0.3333,
+      "neuralese_qwen_procrustes_stripped": 0.0
+    },
+    "2035": {
+      "native_raw_intact": 1.0,
+      "english_64tok_intact": 1.0,
+      "neuralese_smol_intact": 0.1667,
+      "neuralese_smol_stripped": 0.1667,
+      "null_kv_shuffle": 0.1667,
+      "neuralese_qwen_procrustes_intact": 0.4167,
+      "neuralese_qwen_procrustes_stripped": 0.0
+    }
+  },
+  "thresholds_passed": true
+}
